@@ -1,0 +1,17 @@
+# Expo / React Native
+node_modules/
+.expo/
+.expo-shared/
+web-build/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+
+# Local env files
+.env*.local
+
+# macOS system files
+.DS_Store
